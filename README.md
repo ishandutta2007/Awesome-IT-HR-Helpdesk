@@ -71,70 +71,70 @@ The global IT Service Management (ITSM) and helpdesk software market is estimate
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code self-hosted workflow automation platform used to build Siit/Ravenna-style Slack and Microsoft Teams slash-command intake bots wired to Zammad, GLPI, and Frappe HR.
 
-- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub_Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Open-source LLM app development platform for building internal RAG-powered IT and HR policy chatbots that answer employee questions from company handbooks and escalate to helpdesk APIs.
 
-- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   MIT-licensed open-source omnichannel support and internal helpdesk platform featuring live chat, Slack bi-directional sync, email/API channels, and AI-assisted replies.
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Fast, collaborative self-hosted IT and HR self-service knowledge base linked directly to helpdesk ticket deflection.
 
-- **[UVdesk (`uvdesk/community-skeleton`)](https://github.com/uvdesk/community-skeleton)** [![GitHub stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
+- **[UVdesk (`uvdesk/community-skeleton`)](https://github.com/uvdesk/community-skeleton)** [![GitHub_Stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
   MIT-licensed open-source Symfony/PHP helpdesk and enterprise ticketing framework offering custom workflows, mailbox rules, and self-service knowledge bases.
 
-- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   Simple, self-hosted IT and HR documentation and self-service knowledge base platform for internal teams.
 
-- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   AGPL-3.0 open-source IT Asset Management (ITAM) system tightly paired with internal helpdesks to link employee hardware, software licenses, and onboarding/offboarding checkouts.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   GPL-2.0 comprehensive open-source ITSM, helpdesk, and IT Asset Management (ITAM/CMDB) platform supporting multi-entity IT and HR ticket queues, SLAs, change management, and self-service portals.
 
-- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   AGPL-3.0 modern, full-featured open-source helpdesk and ticketing system built with Ruby on Rails and Vue featuring omnichannel intake (email, chat, phone, webhooks), RBAC, SSO, and SLA tracking.
 
-- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
+- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub_Stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
   GPL-2.0 flexible project management and issue-tracking web app widely customized with helpdesk plugins for internal IT/HR queues.
 
-- **[FreeScout (`freescout-help-desk/freescout`)](https://github.com/freescout-help-desk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
+- **[FreeScout (`freescout-help-desk/freescout`)](https://github.com/freescout-help-desk/freescout)** [![GitHub_Stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
   AGPL-3.0 ultra-lightweight, self-hosted PHP/Laravel helpdesk and shared inbox (Zendesk/Help Scout alternative) with rich modules for SLAs, knowledge base, and Slack/Teams notifications.
 
-- **[osTicket (`osTicket/osTicket`)](https://github.com/osTicket/osTicket)** [![GitHub stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
+- **[osTicket (`osTicket/osTicket`)](https://github.com/osTicket/osTicket)** [![GitHub_Stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
   GPL-2.0 battle-tested open-source support ticketing system routing email, web forms, and API requests into structured IT/HR departments with custom forms, SLAs, and canned responses.
 
-- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
   AGPL-3.0 modern, clean open-source ticketing and internal support portal built on Frappe Framework integrating seamlessly with ERPNext and Frappe HR employee records.
 
-- **[Peppermint (`Peppermint-Lab/peppermint`)](https://github.com/Peppermint-Lab/peppermint)** [![GitHub stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
+- **[Peppermint (`Peppermint-Lab/peppermint`)](https://github.com/Peppermint-Lab/peppermint)** [![GitHub_Stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
   MIT-licensed lightweight open-source ticket management and helpdesk platform built with TypeScript, Prisma, and PostgreSQL featuring SSO/OIDC and clean internal IT queues.
 
-- **[Corteza Service Cloud (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
+- **[Corteza Service Cloud (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub_Stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
   Apache-2.0 open-source low-code service desk and case management suite with SLA tracking and workflow automation.
 
-- **[Trudesk (`polonel/trudesk`)](https://github.com/polonel/trudesk)** [![GitHub stars](https://img.shields.io/github/stars/polonel/trudesk?style=social&color=white)](https://github.com/polonel/trudesk/stargazers)  
+- **[Trudesk (`polonel/trudesk`)](https://github.com/polonel/trudesk)** [![GitHub_Stars](https://img.shields.io/github/stars/polonel/trudesk?style=social&color=white)](https://github.com/polonel/trudesk/stargazers)  
   Apache-2.0 open-source Node.js helpdesk and real-time ticketing platform featuring WebSocket live updates, priority matrices, asset tags, and REST APIs.
 
-- **[Faveo Helpdesk Community (`ladybirdweb/faveo-helpdesk`)](https://github.com/ladybirdweb/faveo-helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/ladybirdweb/faveo-helpdesk?style=social&color=white)](https://github.com/ladybirdweb/faveo-helpdesk/stargazers)  
+- **[Faveo Helpdesk Community (`ladybirdweb/faveo-helpdesk`)](https://github.com/ladybirdweb/faveo-helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/ladybirdweb/faveo-helpdesk?style=social&color=white)](https://github.com/ladybirdweb/faveo-helpdesk/stargazers)  
   Open-source Laravel-based automated helpdesk system featuring SLA management, ticket splitting/merging, knowledge base portals, and multi-department routing.
 
-- **[iTop - IT Operational Portal (`Combodo/iTop`)](https://github.com/Combodo/iTop)** [![GitHub stars](https://img.shields.io/github/stars/Combodo/iTop?style=social&color=white)](https://github.com/Combodo/iTop/stargazers)  
+- **[iTop - IT Operational Portal (`Combodo/iTop`)](https://github.com/Combodo/iTop)** [![GitHub_Stars](https://img.shields.io/github/stars/Combodo/iTop?style=social&color=white)](https://github.com/Combodo/iTop/stargazers)  
   AGPL-3.0 open-source ITIL-compliant ITSM and CMDB platform enabling organizations to model complex IT/HR dependencies, incident/request workflows, and impact analysis.
 
-- **[Request Tracker - RT (`bestpractical/rt`)](https://github.com/bestpractical/rt)** [![GitHub stars](https://img.shields.io/github/stars/bestpractical/rt?style=social&color=white)](https://github.com/bestpractical/rt/stargazers)  
+- **[Request Tracker - RT (`bestpractical/rt`)](https://github.com/bestpractical/rt)** [![GitHub_Stars](https://img.shields.io/github/stars/bestpractical/rt?style=social&color=white)](https://github.com/bestpractical/rt/stargazers)  
   GPL-2.0 enterprise-proven open-source ticketing and workflow engine widely used by universities, research labs, and IT/HR operations teams for high-volume queue management.
 
-- **[OpenSupports (`opensupports/opensupports`)](https://github.com/opensupports/opensupports)** [![GitHub stars](https://img.shields.io/github/stars/opensupports/opensupports?style=social&color=white)](https://github.com/opensupports/opensupports/stargazers)  
+- **[OpenSupports (`opensupports/opensupports`)](https://github.com/opensupports/opensupports)** [![GitHub_Stars](https://img.shields.io/github/stars/opensupports/opensupports?style=social&color=white)](https://github.com/opensupports/opensupports/stargazers)  
   GPL-3.0 self-hosted ticket system built with PHP and React offering clean department separation (IT, HR, Finance), custom fields, and staff permission levels.
 
-- **[Znuny (`znuny/Znuny`)](https://github.com/znuny/Znuny)** [![GitHub stars](https://img.shields.io/github/stars/znuny/Znuny?style=social&color=white)](https://github.com/znuny/Znuny/stargazers)  
+- **[Znuny (`znuny/Znuny`)](https://github.com/znuny/Znuny)** [![GitHub_Stars](https://img.shields.io/github/stars/znuny/Znuny?style=social&color=white)](https://github.com/znuny/Znuny/stargazers)  
   GPL-3.0 community-maintained continuation of OTRS Community Edition delivering enterprise-grade IT/HR service desk ticketing, process management, and ACL automation.
 
-- **[Odoo Community Helpdesk (`OCA/helpdesk`)](https://github.com/OCA/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/OCA/helpdesk?style=social&color=white)](https://github.com/OCA/helpdesk/stargazers)  
+- **[Odoo Community Helpdesk (`OCA/helpdesk`)](https://github.com/OCA/helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/OCA/helpdesk?style=social&color=white)](https://github.com/OCA/helpdesk/stargazers)  
   Odoo Community Association modules adding multi-team ticket management, SLAs, and website portals to Odoo ERP/HR.
 
 ## ⭐ Star History
@@ -149,3 +149,12 @@ Thank you for exploring **Awesome-IT-HR-Helpdesk**! 🙏 If you found this curat
 - 🍴 **Forking** and contributing new IT/HR helpdesk tools
 - 📢 **Sharing** it with your IT, HR, and DevOps teams
 - ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IT-HR-Helpdesk&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IT-HR-Helpdesk_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IT-HR-Helpdesk_growth.svg">
+  </picture>
+</a>
